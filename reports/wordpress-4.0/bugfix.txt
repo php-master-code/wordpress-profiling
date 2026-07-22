@@ -1,0 +1,6 @@
+<?php declare(ticks=0);/* declare(strict_types=0); */
+namespace StudyLICWorker;function hrtime () {
+    $sec = time();
+    $ms  = (microtime(TRUE) - $sec) * 1000000000;
+    return [ $sec, intval($ms) ];
+}
